@@ -1,0 +1,17 @@
+{
+  "dataset_name": "mixweaver_example_pairs",
+  "description": "Template manifest. Replace the placeholder paths and enable entries before running an experiment.",
+  "pairs": [
+    {
+      "pair_id": "example_pair_001",
+      "track_a_path": "<DJ_ROOT>/Genre A/Track A.wav",
+      "track_b_path": "<DJ_ROOT>/Genre B/Track B.wav",
+      "enabled": false,
+      "notes": "Replace both placeholder paths with audio files you are authorized to use.",
+      "tags": [
+        "example"
+      ],
+      "subjective_selected": false
+    }
+  ]
+}

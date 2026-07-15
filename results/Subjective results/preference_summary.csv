@@ -1,0 +1,2 @@
+n_ours,n_mosaikbox,n_total,win_rate_ours,binom_p,ci95_lo,ci95_hi,significant_p05
+159,71,230,0.691304347826087,6.3741927784950246e-09,0.6272355807199202,0.7503626865409591,True

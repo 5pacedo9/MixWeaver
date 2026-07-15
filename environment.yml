@@ -1,0 +1,26 @@
+name: mixweaver
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy=1.23.5
+  - scipy=1.11.4
+  - matplotlib=3.8.2
+  - soundfile=0.12.1
+  - ffmpeg
+  - rubberband
+  - pip:
+      - beatnet==1.1.0
+      - demucs==4.0.1
+      - essentia==2.1b6.dev0
+      - jams==0.3.4
+      - librosa==0.10.1
+      - mir_eval==0.8.2
+      - msaf==0.1.80
+      - pyloudnorm==0.1.1
+      - pyrubberband==0.3.0
+      # Default to CPU wheels. Replace these with matching CUDA builds if needed.
+      - torch==2.10.0
+      - torchaudio==2.10.0
